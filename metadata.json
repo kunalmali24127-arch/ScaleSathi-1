@@ -1,0 +1,10 @@
+{
+  "name": "ScaleSathi",
+  "description": "AI growth advisor for new local shop owners in India. Real competitor analysis, pricing calculations, poster audits, and blunt business advice in English, Hindi, and Marathi.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
